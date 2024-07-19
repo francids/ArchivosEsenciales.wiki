@@ -1,4 +1,4 @@
-## Archivos Esenciales
+# Archivos Esenciales
 
 **Archivos Esenciales** es una aplicación de escritorio que brinda al usuario las herramientas necesarias para trabajar con archivos PDF e imágenes de manera eficiente y sencilla. Desde combinar y dividir PDF hasta comprimir, proteger y convertir imágenes, **Archivos Esenciales** permite al usuario realizar diversas tareas de forma rápida y sencilla.
 

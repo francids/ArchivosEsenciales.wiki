@@ -22,6 +22,5 @@ Primordialmente se estará desarrollando para los usuarios de Windows. Puede que
 ## Tecnologías
 
 - Avalonia UI: [Sitio web](https://avaloniaui.net/)
-    - .NET MAUI: Marco de trabajo para el desarrollo de la aplicación. [Documentación](https://learn.microsoft.com/es-es/dotnet/maui/what-is-maui)
     - C#: Lenguaje de programación para la lógica de la aplicación.
     - XAML (.axaml): Lenguaje para la interfaz de la aplicación.

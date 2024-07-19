@@ -1,5 +1,3 @@
-# Línea Gráfica de Archivos Esenciales
-
 ## Logo
 
 <img alt="Archivos Esenciales Logo Light" src="https://raw.githubusercontent.com/francids/ArchivosEsenciales/master/LogoBannerDark.png" width="49%" />

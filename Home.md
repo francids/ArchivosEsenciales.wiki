@@ -1,26 +1,21 @@
 # Archivos Esenciales
 
-**Archivos Esenciales** es una aplicación de escritorio que brinda al usuario las herramientas necesarias para trabajar con archivos PDF e imágenes de manera eficiente y sencilla. Desde combinar y dividir PDF hasta comprimir, proteger y convertir imágenes, **Archivos Esenciales** permite al usuario realizar diversas tareas de forma rápida y sencilla.
+**Archivos Esenciales** es una aplicación de escritorio integral que te proporciona las herramientas esenciales para gestionar y transformar tus archivos PDF e imágenes con facilidad. Convierte tus PDF a documentos de Word editables, presentaciones de PowerPoint o imágenes. Reduce el tamaño de tus PDF. Además, transforma tus imágenes a formatos PNG o JPG y optimiza su tamaño. **Archivos Esenciales** simplifica tus tareas diarias, permitiendo trabajar con tus archivos de manera rápida y efectiva.
 
-## Funciones de Archivos Esenciales
+## Funciones
 
-* Combinar PDF's
-* Dividir PDF
+* Convertir PDF a Word
+* Convertir PDF a PowerPoint
+* Convertir PDF a Imagen
 * Comprimir PDF
-* Proteger PDF
-* Transformar PDF a Word
-* Transformar PDF a PowerPoint
-* Transformar PDF a Imagen (JPG / PNG)
+* Convertir imagen a PNG o JPG
 * Comprimir imagen
-* Convertir imagen (PNG, JPG, WEBP)
-* Redimensionar imagen
 
 ## Plataformas objetivas
 
-Primordialmente se estará desarrollando para los usuarios de Windows. Puede que en un futuro se adapte a Linux y/o MacOS.
+Primordialmente se estará desarrollando para los usuarios de Windows. Puede que en un futuro se adapte a MacOS.
 
 ## Tecnologías
 
-- Avalonia UI: [Sitio web](https://avaloniaui.net/)
-    - C#: Lenguaje de programación para la lógica de la aplicación.
-    - XAML (.axaml): Lenguaje para la interfaz de la aplicación.
+- [.NET MAUI](https://dotnet.microsoft.com/apps/maui)
+- [Aspose](https://www.aspose.app/)

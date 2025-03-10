@@ -18,3 +18,5 @@
 
 - Archivo
     - [Google Fonts](https://fonts.google.com/specimen/Archivo)
+- Gochi Hand
+    - [Google Fonts](https://fonts.google.com/specimen/Gochi+Hand)
